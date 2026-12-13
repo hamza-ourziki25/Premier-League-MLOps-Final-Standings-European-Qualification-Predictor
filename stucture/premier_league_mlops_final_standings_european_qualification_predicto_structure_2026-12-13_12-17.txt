@@ -1,0 +1,89 @@
+Folder map of c:\Users\hamza\Documents\Premier-League-MLOps-Final-Standings-European-Qualification-Predicto
+==================================================
+
+├── .git/
+│   ├── hooks/
+│   │   ├── applypatch-msg.sample
+│   │   ├── commit-msg.sample
+│   │   ├── fsmonitor-watchman.sample
+│   │   ├── post-update.sample
+│   │   ├── pre-applypatch.sample
+│   │   ├── pre-commit.sample
+│   │   ├── pre-merge-commit.sample
+│   │   ├── pre-push.sample
+│   │   ├── pre-rebase.sample
+│   │   ├── pre-receive.sample
+│   │   ├── prepare-commit-msg.sample
+│   │   ├── push-to-checkout.sample
+│   │   ├── sendemail-validate.sample
+│   │   └── update.sample
+│   ├── info/
+│   │   └── exclude
+│   ├── logs/
+│   │   ├── refs/
+│   │   │   ├── heads/
+│   │   │   │   └── main
+│   │   │   └── remotes/
+│   │   │       └── origin/
+│   │   │           └── main
+│   │   └── HEAD
+│   ├── objects/
+│   │   ├── 49/
+│   │   │   └── 7188dbd5bdf4f56c8779ab8b63554defa849f4
+│   │   ├── 63/
+│   │   │   └── f8fd5ff8de006743735d97df0e0d77e8fa0100
+│   │   ├── 70/
+│   │   │   └── aa2485fbdc36ef97af61c92cb56e7085dde5c7
+│   │   ├── info/
+│   │   └── pack/
+│   ├── refs/
+│   │   ├── heads/
+│   │   │   └── main
+│   │   ├── remotes/
+│   │   │   └── origin/
+│   │   │       └── main
+│   │   └── tags/
+│   ├── COMMIT_EDITMSG
+│   ├── config
+│   ├── description
+│   ├── HEAD
+│   └── index
+├── data/
+│   ├── data_grouped/
+│   │   ├── data_for_current/
+│   │   │   └── pl-26-27.csv
+│   │   ├── data_for_test/
+│   │   │   ├── pl-24-25.csv
+│   │   │   └── pl-25-26.csv
+│   │   └── data_for_train/
+│   │       ├── pl-15-16.csv
+│   │       ├── pl-16-17.csv
+│   │       ├── pl-17-18.csv
+│   │       ├── pl-18-19.csv
+│   │       ├── pl-19-20.csv
+│   │       ├── pl-20-21.csv
+│   │       ├── pl-21-22.csv
+│   │       ├── pl-22-23.csv
+│   │       └── pl-23-24.csv
+│   └── raw/
+│       ├── Current prediction/
+│       │   └── pl-26-27.csv
+│       ├── testing/
+│       │   ├── pl-24-25.csv
+│       │   └── pl-25-26.csv
+│       ├── training/
+│       │   ├── pl-15-16.csv
+│       │   ├── pl-16-17.csv
+│       │   ├── pl-17-18.csv
+│       │   ├── pl-18-19.csv
+│       │   ├── pl-19-20.csv
+│       │   ├── pl-20-21.csv
+│       │   └── pl-21-22.csv
+│       └── Validation/
+│           ├── pl-22-23.csv
+│           └── pl-23-24.csv
+├── notebook/
+│   └── data_engineers.ipynb
+├── stucture/
+│   └── premier_league_mlops_final_standings_european_qualification_predicto_structure_2026-12-13_11-56.txt
+└── README.md
