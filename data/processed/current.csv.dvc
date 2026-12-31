@@ -1,0 +1,5 @@
+outs:
+- md5: 9c8f40125a43ba59574ff29ff5725613
+  size: 8888
+  hash: md5
+  path: current.csv
