@@ -1,4 +1,4 @@
 [core]
-    remote = myremote
-['remote "myremote"']
-    url = C:\dvc
+    remote = gdrive
+['remote "gdrive"']
+    url = gdrive://1ULLWN3ahj-ne1WOoFxqep_InatJHHfmM
